@@ -1,0 +1,212 @@
+
+*{
+    margin: 0;
+
+    
+    padding: 0;
+
+    
+    box-sizing: border-box;
+
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* Body */
+
+
+body{
+
+    /* Body ko Flex Container bana diya */
+    display: flex;
+
+    /* Horizontal center */
+    justify-content: center;
+
+    /* Vertical center */
+    align-items: center;
+
+    /* Screen ki poori height */
+    height: 100vh;
+
+    /* Background gradient */
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+
+}
+
+
+
+/* Main Container */
+
+
+.container{
+
+    /* Container ki width */
+    width: 450px;
+
+    /* White Background */
+    background: white;
+
+    /* Corner round */
+    border-radius: 20px;
+
+    /* Andar ki spacing */
+    padding: 30px;
+
+    /* Shadow */
+    box-shadow:0px 0px 20px rgba(0,0,0,0.2);
+
+    /* Text center */
+    text-align:center;
+
+}
+
+
+/* Heading */
+
+
+.container h1{
+
+    /* Neeche spacing */
+    margin-bottom:20px;
+
+    /* Text color */
+    color:#333;
+
+}
+
+
+
+/* Search Box */
+
+
+.search-box{
+
+    /* Input aur Button ek line me */
+    display:flex;
+
+    /* Dono ke beech gap */
+    gap:10px;
+
+}
+
+
+
+/* Input Box */
+
+
+.search-box input{
+
+    /* Bachi hui width le lo */
+    flex:1;
+
+    /* Andar spacing */
+    padding:12px;
+
+    /* Border */
+    border:1px solid gray;
+
+    /* Round Border */
+    border-radius:10px;
+
+    /* Font Size */
+    font-size:16px;
+
+}
+
+
+
+/* Search Button */
+
+
+.search-box button{
+
+    /* Andar spacing */
+    padding:12px 20px;
+
+    /* Background */
+    background:#2196f3;
+
+    /* Text color */
+    color:white;
+
+    /* Border hata diya */
+    border:none;
+
+    /* Cursor hand */
+    cursor:pointer;
+
+    /* Round */
+    border-radius:10px;
+
+}
+
+
+/* Mouse le jane par */
+
+.search-box button:hover{
+
+    /* Color change */
+    background:#0b7dda;
+
+}
+
+
+
+/* Weather Box */
+
+
+.weather{
+
+    /* Upar space */
+    margin-top:30px;
+
+}
+
+
+/* Weather Icon */
+
+.weather img{
+
+    /* Width */
+    width:120px;
+
+}
+
+
+/* Temperature */
+
+#temperature{
+
+    /* Font size */
+    font-size:40px;
+
+    /* Spacing */
+    margin:15px 0;
+
+}
+
+
+/* Description */
+
+#description{
+
+    font-size:20px;
+
+    color:#555;
+
+}
+
+
+/* Humidity aur Wind */
+
+#humidity,
+#wind{
+
+    margin-top:10px;
+
+    font-size:18px;
+
+}
